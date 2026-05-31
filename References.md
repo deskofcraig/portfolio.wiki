@@ -14,7 +14,7 @@ jessicaogenche@gmail.com \
 
 ***
 
-### Rueben Fenemore \
+### Rueben Fenemore 
 Principal Strategic Designer \
 Urban Utilities \
 reuben.fenemore@gmail.com \
